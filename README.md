@@ -1,0 +1,1 @@
+# wikiseed-manifest
